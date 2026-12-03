@@ -1,0 +1,52 @@
+# Reproducibility and data loading
+seed: 20
+num_workers: 0
+batch_size: 96
+drop_last: false
+
+# Training
+max_iter: 1000
+early_stop: 0
+log_interval: 50
+
+# Optimizer and scheduler
+lr: 1.0e-3
+weight_decay: 1.0e-5
+lr_scheduler: false
+lr_gamma: 3.0e-4
+lr_decay: 0.75
+
+# Dataset
+# Choices: seed_feature, seediv_feature, deap_v, deap_a
+dataset_name: seed_feature
+session: 1
+feature_name: de_LDS
+window_sec: 1.0
+step_sec: null
+use_lds: true
+baseline_removal: true
+
+# Replace these public placeholders with local dataset paths.
+seed_feature_path: data/SEED/ExtractedFeatures
+seediv_feature_path: data/SEED_IV/eeg_feature_smooth
+deap_path: data/DEAP
+
+# Optional: load a prepared .npz containing data, labels, and groups.
+dataset_cache: null
+
+# Output
+saved_model: true
+tmp_saved_path: logs
+
+# Experiment variant
+# Only the complete TACL-DG method is included.
+ablation: full
+
+# Exact-budget channel learning
+num_selected_channels: 12
+
+# Source-to-source meta-transfer
+inner_learning_rate: 1.0e-3
+num_inner_steps: 1
+num_domains_per_iter: 3
+second_order: true
