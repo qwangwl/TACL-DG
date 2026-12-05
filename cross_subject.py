@@ -47,11 +47,6 @@ def cross_subject(args):
     labels = dataset["labels"]
     groups = dataset["groups"]
     subject_ids = np.unique(groups[:, 0])
-    if args.targets is not None:
-        unknown = set(args.targets) - set(subject_ids.tolist())
-        if unknown:
-            raise ValueError(f"Unknown target subjects: {sorted(unknown)}")
-        subject_ids = np.array([s for s in subject_ids if s in args.targets])
     results = []
 
     for fold_index, subject_id in enumerate(subject_ids, start=1):

@@ -85,5 +85,4 @@ def get_parser():
     parser.add_argument("--num_domains_per_iter", type=int, default=3)
     parser.add_argument("--second_order", type=str2bool, default=True)
     parser.add_argument("--device", default="auto", help="auto, cpu, cuda, or cuda:N")
-    parser.add_argument("--targets", type=int, nargs="+", help="Optional held-out subject IDs; all source subjects are retained")
     return parser

@@ -21,16 +21,16 @@ The method consists of three components:
 .
 ├── README.md
 ├── requirements.txt           # Python dependencies
-├── tacl_dg.yaml                # Data paths and default experiment settings
+├── tacl_dg.yaml               # Data paths and default experiment settings
 ├── config.py                  # Command-line and YAML argument parsing
 ├── cross_subject.py           # Entry point for cross-subject LOSO experiments
 ├── get_model_utils.py         # Model, optimizer, and trainer initialization
 ├── data_utils/                # Dataset dispatch, normalization, and DataLoaders
 ├── datasets/                  # SEED, SEED-IV, and DEAP data readers
 ├── models/
-│   └── TACLDG.py               # Channel gating, prediction network, and sparse inference
+│   └── TACLDG.py              # Channel gating, prediction network, and sparse inference
 ├── trainers/
-│   └── TACLDGTrainer.py        # Meta-transfer training and MGDA
+│   └── TACLDGTrainer.py       # Meta-transfer training and MGDA
 └── utils/                     # Random seeds, evaluation, and result saving
 ```
 
